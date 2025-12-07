@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body{
+            background-color: silver;
+        }
+        .sub{
+            color: orangered;
+            /* border: 1px solid orangered; */
+            padding: 5px;
+            border-radius: 5px;
+            background-color: #2b2c2b;
+        }
+        .sub:hover{
+            background-color: darkslategrey
+        }
+        .my-container{
+            background-color:#353635;
+            display: flex;
+            justify-content: space-between;
+            padding: 5px;
+            /* border: 2px solid #ff5900; */
+            /* border-radius: 10px; */
+
+        }
+        @font-face {
+            font-family: "Breakfury-personal use";
+            src: url("fonts\Breakfury.ttf") format("truetype");
+        }
+        .title{
+            font-family: "Breakfury-personal use", sans-serif;
+            font-weight: bold;
+            font-size: 25px;
+            color: orangered;
+        }
+        .search{
+            padding: 5px;
+            border-radius: 10px;
+
+        }
+        .DS{
+            border: 2px solid #1D1F1D;
+            color: #1D1F1D;
+        }
+        .my-navbar{
+            padding: 5px;
+            background-color: #2b2c2b;
+            gap: 50px;
+            display: flex;
+            /* border: 2px solid greenyellow; */
+            /* border-radius: 5px; */
+            /* justify-content: space-between; */
+        }
+        .my-navbar a{
+            text-decoration: none;
+            font-size: 20px;
+            color: silver;
+        }
+        p{
+            color: white;
+        }
+        h1{
+            color: rgb(255, 153, 0);
+        }
+        .Dinos{
+            background-color: #1D1F1D;
+            /* border: 1px solid #28FF00; */
+            /* border-radius: 10px; */
+            padding: 20px;
+            /* margin: 10px; */
+            margin-top: 1px;
+        }
+        .sauropods{
+            display: flex;
+            /* border: 2px solid #28FF00; */
+            background-color: silver;
+            padding: 20px;
+            justify-content: space-between;
+            border-radius: 20px;
+            margin: 10px;
+        }
+        .brach{
+            background-color: #1D1F1D;
+            /* border: 2px solid #28FF00; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .Apat{
+            background-color: #1D1F1D;
+            /* border: 2px solid #28FF00; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .dip{
+            background-color: #1D1F1D;
+            /* border: 2px solid #28FF00; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        h1{
+            display: flex;
+            justify-content: center;
+        }
+        .mid{
+            display: flex;
+            /* border: 2px solid #28FF00; */
+            background-color: silver;
+            padding: 20px;
+            justify-content: space-between;
+            border-radius: 20px;
+            margin: 10px;
+        }
+        .Ank{
+            background-color: #1D1F1D;
+            /* border: 2px solid #ffdd00; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .tri{
+            background-color: #1D1F1D;
+            /* border: 2px solid #ffdd00; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .Steg{
+            background-color: #1D1F1D;
+            /* border: 2px solid #ffdd00; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .type{
+            display: flex;
+            justify-content: center;
+
+        }
+        .bigcarn{
+            display: flex;
+            /* border: 2px solid #28FF00; */
+            /* background-color: #360a0a; */
+            background-color: silver;
+            padding: 20px;
+            justify-content: space-between;
+            border-radius: 20px;
+            margin: 10px;
+        }
+        .T-REX{
+            background-color: #1D1F1D;
+            /* border: 2px solid #eb0a0a; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .Spino{
+            background-color: #1D1F1D;
+            /* border: 2px solid #eb0a0a; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .Giga{
+            background-color: #1D1F1D;
+            /* border: 2px solid #eb0a0a; */
+            border-radius: 10px;
+            padding: 10px;
+        }
+        .subscribe{
+            display: flex;
+            justify-content: space-around;
+            padding-left: 150px;
+            padding-right: 150px;
+            padding-bottom: 50px;
+            padding-top: 20px;
+            border-radius: 40px;
+            margin: 60px;
+        }
+        .pro{
+            background-color: #1D1F1D;
+            /* border: solid 4px #4EF2F2; */
+            border-radius: 40px;
+            width: 250px;
+            height: 400px;
+            padding: 10px;
+        }
+        .B{
+            color:#28FF00;
+            margin-left: 20px;
+            /* text-shadow: 2px 2px 5px silver; */
+            justify-content: end;
+        }
+        .B2{
+            color: #28FF00;
+            margin-left: 20px;
+            /* text-shadow: 2px 2px 5px silver; */
+        }
+        .B3{
+            color: #28FF00;
+            margin-left: 20px;
+            /* text-shadow: 2px 2px 5px silver; */
+        }
+        .pro2{
+            background-color: #1D1F1D;
+            /* border: solid 4px rgb(162, 255, 0); */
+            border-radius: 40px;
+            width: 250px;
+            height: 400px;
+            padding: 10px;
+        }
+        .pro3{
+            background-color: #1D1F1D;
+            /* border: solid 4px orangered; */
+            border-radius: 40px;
+            width: 250px;
+            height: 400px;
+            padding: 5px;
+        }
+        .h1{
+            color: #28FF00;
+            justify-content: center;
+            display: flex;
+        }
+        .h2{ 
+            color: #28FF00;
+            justify-content: center;
+            display: flex;
+        }
+        .h3{
+            color: #28FF00;
+            justify-content: center;
+            display: flex;
+        }
+        .sb1{
+            color:skyblue ;
+            /* border: 2px solid #4EF2F2; */
+            margin: 75px;
+            width: 100px;
+            background-color: #1D1F1D;
+        }
+        .sb1:hover{
+            background-color: #28FF00;
+        }
+        .sb2{
+            color: #e0f557;
+            /* border: 2px solid rgb(162, 255, 0); */
+            margin: 75px;
+            width: 100px;
+            background-color: #1D1F1D;
+        }
+        .sb2:hover{
+            background-color: greenyellow;
+        }
+        .sb3{
+            color: red;
+            /* border:2px solid red; */
+            margin: 70px;
+            width: 100px;
+            background-color: #1D1F1D;
+        }
+        .sb3:hover{
+            background-color: orange;
+        }
+        .li1{
+            color: #28FF00;
+        }
+        .li2{
+            color: #28FF00;
+        }
+        .li3{
+            color: #28FF00;
+        }
+        .HYBRIDS{
+            background-color: #0d0e0d;
+            /* border: 3px solid #28FF00; */
+            padding: 20px;
+            border-radius: 20px;
+        }
+        h3{
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            font-size: 40px;
+            font-weight: bold;
+            color: #360a0a;
+        }
+        .BK{
+            border: 1px solid aqua;
+            color: aquamarine;
+            background-color: #1D1F1D;
+        }
+        .BK:hover{
+            background-color:#28FF00;
+        }
+        .BKM{
+            border: 1px solid #28FF00;
+            color: #28FF00;
+            background-color: #1D1F1D;
+        }
+        .BKM:hover{
+            background-color: #ffdd00;
+        }
+        .BKC{
+            border: 1px solid #ff0000;
+            color: #ff0000;
+            background-color: #1D1F1D;
+        }
+        .BKC:hover{
+            background-color: orange;
+        }
+        .DC{
+            display: flex;
+            border: 1px solid #28FF00;
+            padding: 20px;
+            border-radius: 10px;
+            justify-content: space-between;
+            animation: DC-blink 1s step-start infinite;
+        }
+        .BKH{
+            /* border: 1px solid red; */
+            color: yellow;
+            background-color: #1D1F1D;
+            height: 100px;
+        }
+        .BKH:hover{
+            background-color: rgb(255, 0, 0);
+        }
+        .SS{
+            color: wheat;
+            font-size: 10px;
+        }
+        @keyframes DC-blink{
+            0%, 49%{background-color: transparent;}
+            50%, 100%{background-color: #360a0a;}
+        }
+        .doch{
+            display: flex;
+            font-size: 35px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            color: rgba(255, 255, 255, 0.5);
+            font-weight: bold;
+            justify-content: end;
+        }
+        .doc{
+            position: relative;
+            background-image: url(https://m.media-amazon.com/images/S/pv-target-images/5e96e8cbc3e197eb15349dcbf8280faee7478685859d10dafd5c58b4ec730c73.jpg);
+            width: 100%;
+            height: 600px;
+            background-size: cover;
+            background-position: center;
+        }
+        .PHB{
+            display: flex;
+            background-color: rgba(255, 255, 255, 0.4);
+            margin: 30px;
+            justify-content: flex-end;
+            height: 90px;
+            width: 230px;
+            font-size: 50px;
+        }
+        .PHB:hover{
+            background-color: silver;
+        }
+    </style>
+</head>
+<body>
+    <div class="my-container">
+        <div class="title">DINO NERD <sub class="SS">ENC.</sub></div>
+        <div class="search">
+            <input class="searc1" type="search" placeholder="search about a dino">
+            <button class="DS">Search</button>
+        </div>
+        <div>
+            <button class="sub">SUBSCRIBE</button>
+            <button class="sub">SIGN-IN</button>
+        </div>
+    </div>
+    <div class="my-navbar">
+        <a href="#">Account</a>
+        <a href="#">HOME</a>
+        <a href="#">Encyclopedia owned</a>
+        <a href="#">Diet</a>
+        <a href="#">Ecosystem</a>
+    </div>
+    <div class="doc">
+        <h1 class="doch">Check out <br>One of the Greatest Documentaries <br>About these APEX PREDATORS</h1>
+        <button class="PHB">CheckOut</button>
+    </div>
+    <div class="Dinos"><h1>JURASSIC PERIOD</h1>
+        <div class="sauropods">
+            <div class="brach">
+                <h1>Brachiosaurus</h1>
+                <img src="https://i.pinimg.com/736x/b1/79/6e/b1796ea1405093c38afb91e9bf03cc65.jpg" height="300px" width="400px">
+                <p>
+                    Brachiosaurus was one of the most distinctive sauropods <br>
+                    of the Late Jurassic (~154–150 million years ago), <br>
+                    known for its unusually long front legs and towering <br>
+                    neck that let it reach vegetation other dinosaurs couldn’t. <br>
+                </p>
+                <a href="brach.html">
+                    <button class="BK">KNOW MORE</button>
+                </a>
+            </div>
+            <div class="Apat">
+                <h1>Apatosaurus</h1>
+                <img src="https://i.ytimg.com/vi/gZJPl3yIr3k/maxresdefault.jpg" width="400px" height="300px">
+                <p>
+                    Apatosaurus lived during the Late Jurassic <br>
+                    (~152–151 million years ago) <br>
+                    in what is now western North America. <br>
+                    It’s one of the most recognizable sauropods <br>
+                    and was long confused with the famous “Brontosaurus.”<br>
+                </p>
+                <a href="apato.html">
+                    <button class="BK">KNOW MORE</button>
+                </a>
+            </div>
+            <div class="dip">
+                <h1>Diplodocus</h1>
+                <img src="https://i.pinimg.com/736x/0a/37/92/0a379276a147aca63626c2348671b671.jpg" height="300px" width="350px">
+                <p>
+                    Diplodocus lived during the Late Jurassic <br>
+                    (~154–152 million years ago) <br>
+                    in what is now western North America. <br>
+                    It is one of the longest dinosaurs <br>
+                    ever discovered and a classic representative of the <br>
+                    diplodocid sauropods. <br>
+                </p>
+                <a href="diplo.html">
+                    <button class="BK">KNOW MORE</button>
+                </a>
+            </div>
+        </div>
+        <div class="mid">
+            <div class="tri">
+                <h1>TRICERATOPS</h1>
+                <img src="https://i.pinimg.com/736x/65/58/8e/65588ecd97184161da0f5795636d7e0d.jpg" width="400px" height="300px">
+                <p>
+                    Triceratops lived during the Late Cretaceous <br> (~68–66 million years ago)
+                    in what is now <br> North America. It was one of the last non-avian <br> 
+                    dinosaurs and one of the <br> most famous herbivores ever discovered. <br>
+                </p>
+                <a href="tric.html">
+                    <button class="BKM">KNOW MORE</button>
+                </a>
+            </div>
+            <div class="Ank">
+                <h1>ANKYLOSAURUS</h1>
+                <img src="https://i.ytimg.com/vi/7RjkqKuBLNQ/maxresdefault.jpg" width="350px" height="300px">
+                <p>
+                    Ankylosaurus lived at the very end of the Late <br> Cretaceous(~68–66 million years ago)
+                    in <br> North America. <br>It was one of the last and most heavily <br>
+                    armored dinosaurs, built like a living tank. <br>
+                </p>
+                <a href="ank.html">
+                    <button class="BKM">KNOW MORE</button>
+                </a>
+            </div>
+            <div class="Steg">
+                <h1>STEGOSAURUS</h1>
+                <img src="https://i.ytimg.com/vi/FLq62sdiMuI/maxresdefault.jpg" width="350px" height="300px">
+                <p>
+                    Stegosaurus lived during the Late Jurassic <br> (~155–150 million years ago)
+                    in what is now <br>western North America.It is famous for its large back <br>
+                    plates and spiked tail—one of the most iconic <br>dinosaur 
+                    silhouettes in the world.
+                </p>
+                <a href="steg.html">
+                    <button class="BKM">KNOW MORE</button>
+                </a>
+            </div>
+        </div>
+        <div class="bigcarn">
+            <div class="T-REX">
+                <h1>TYRANOSAURUS REX</h1>
+                <img src="https://i.ytimg.com/vi/k7mtu7fQrrI/maxresdefault.jpg" height="250px" width="400px">
+                <p>
+                    T. rex lived during the Late Cretaceous <br> (~68–66 million years ago) <br>
+                    in western North America. It is one of the most famous <br>
+                    and powerful predators ever to walk the Earth.
+                </p>
+                <a href="rex.html">
+                    <button class="BKC">KNOW MORE</button>
+                </a>
+            </div>
+            <div class="Spino">
+                <h1>SPINOSAURUS</h1>
+                <img src="https://i.pinimg.com/736x/75/4c/d0/754cd0d24cff76244b3fac9a531a60cf.jpg" height="250px" width="400px">
+                <p>
+                    Spinosaurus aegyptiacus lived during the Cretaceous period <br>
+                    (~112–93 million years ago) <br>
+                    in North Africa. It is the largest known carnivorous dinosaur, <br>even bigger than T. rex, <br>
+                    and one of the only dinosaurs adapted for <br> a semi-aquatic lifestyle.
+                </p>
+                <a href="spino.html">
+                    <button class="BKC">KNOW MORE</button>
+                </a>
+            </div>
+            <div class="Giga">
+                <h1>GIGANATOSAURUS</h1>
+                <img src="https://i.pinimg.com/736x/99/11/bb/9911bbab16e3d3cb7a4fcc262bbbbcc9.jpg" height="250px" width="400px">
+                <p>
+                    Giganotosaurus carolinii lived during the <br>
+                    Late Cretaceous (~98 million years ago)<br>
+                    It was one of the largest meat-eating dinosaurs ever, <br>
+                    rivaling — and in some ways exceeding T. rex in length.
+                </p>
+                <a href="giga.html">
+                    <button class="BKC">KNOW MORE</button>
+                </a>
+            </div>
+        </div>
+        <div class="HYBRIDS">
+            <center><h3>HYBRID CONTENT</h3></center>
+            <p><b>GORE CONTENT and DISTURBING FACTS</b></p>
+            <p><b>PROCEED AT YOUR OWN RISK</b></p>
+            <div class="DC">
+                <a href="hybrid.html">
+                    <button class="BKH">HYBRIDS</button>
+                </a>
+                <p><b>DO NOT OPEN <br> CONFIDENTIAL!!!!</b></p>
+                <a href="mut.html">
+                    <button class="BKH">MUTANTS</button>
+                </a>
+            </div>
+        </div>
+    </div>
+    <!-- <div class="subscribe">
+        <div class="pro">
+            <h2 class="h1">PRO</h2>
+            <p class="B">BENIFITS</p>
+            <ul type="none">
+                <li class="li1">Any 3 Novels</li>
+                <li class="li1">HYBRID CONTENT</li>
+                <li class="li1">Encyclopedia</li>
+            </ul>
+            <button class="sb1">BUY</button>
+        </div>
+        <div class="pro2">
+            <h2 class="h2">PREMIUM</h2>
+            <p class="B2">BENIFITS</p>
+            <ul type="none">
+                <li class="li2">5 Novels</li>
+                <li class="li2">2 premium Novels</li>
+                <li class="li2">HYBRID CONTENT</li>
+                <li class="li2">HYBRID CUSTOM</li>
+            </ul>
+            <button class="sb2">BUY</button>
+        </div>
+        <div class="pro3">
+            <h2 class="h3">ACE</h2>
+            <p class="B3">BENIFITS</p>
+            <ul type="none">
+                <li class="li3">All Novels</li>
+                <li class="li3">Horror Novels</li>
+                <li class="li3">Movie Novels</li>
+                <li class="li3">Prehistoric Novels</li>
+                <li class="li3">HYBRID CONTENT</li>
+                <li class="li3">DNA CUSTOMS</li>
+                <li class="li3">MUTATION CONTENT</li>
+                <li class="li3">MR.DNA(AI-assisstent)</li>
+            </ul>
+            <button class="sb3">BUY</button>
+        </div>
+    </div> -->
+    <footer class="text-center text-lg-start bg-dark text-white">
+        <section class="" style="background-color: #f1f1f100;">
+            <form action="">
+                <div class="row d-flex justify-content-center align-items-center pt-3">
+                    <div class="col-auto">
+                        <p class="mb-0">
+                            <i class="fas fa-ticket me-2"></i>
+                            <strong>List your Novel</strong>
+                        </p>
+                        <p class="small text-white-50 mb-0">
+                            Got a show, event, activity or a great experience? experience the prehistoric events in IMAX
+                        </p>
+                    </div>
+                    <div class="col-auto">
+                        <div style="background-color: #dc3545; padding: 5px 15px; border-radius: 8px; display: inline-block; text-align: center;">
+                            <button type="submit" class="btn btn-outline-light btn-sm" style="font-weight: bold; border: none;">
+                                Contact Today
+                            </button>
+                        </div>
+                    </div>
+                    </div>
+                </form>
+        </section>
+
+        <div class="text-center p-4" style="background-color: grey;">
+            Copyright 2025 © Jurassic Park PVT.limited Ltd. All Rights Reserved.
+        </div>
+
+        <section class="">
+            <div class="container text-center text-md-start mt-5">
+                <div class="row mt-3">
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            <i class="fas fa-gem me-3"></i>Dino-Nerd ENCYCLOPEDIA
+                        </h6>
+                        <p>
+                            Here you can experience every event that led to extintion as a Show
+                            feed your brain with prehistoric Knowledge
+                        </p>
+                    </div>
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            Products
+                        </h6>
+                        <p><a href="#!" class="text-reset">Lost WOrld</a></p>
+                        <p><a href="#!" class="text-reset">Triassic Space</a></p>
+                        <p><a href="#!" class="text-reset">Prehistoric Terror</a></p>
+                        <p><a href="#!" class="text-reset">Extinction</a></p>
+                    </div>
+
+                    <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">
+                            Useful links
+                        </h6>
+                        <p><a href="#!" class="text-reset">Pricing</a></p>
+                        <p><a href="#!" class="text-reset">Settings</a></p>
+                        <p><a href="#!" class="text-reset">Orders</a></p>
+                        <p><a href="#!" class="text-reset">Help</a></p>
+                    </div>
+
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+                        <h6 class="text-uppercase fw-bold mb-4">Contact</h6>
+                        <p><i class="fas fa-home me-3"></i> HYDERABAD, HYD-507001, IND</p>
+                        <p><i class="fas fa-envelope me-3"></i> info@example.com</p>
+                        <p><i class="fas fa-phone me-3"></i> + 91 7981 9494 35</p>
+                        <p><i class="fas fa-print me-3"></i> + 91 6304 3673 01</p>
+                    </div>
+                    </div>
+                </div>
+        </section>
+        <div class="container pt-4">
+            <section class="mb-4 text-center">
+                <a class="btn btn-link btn-floating btn-lg text-white m-1" href="#!" role="button"><i class="fab fa-facebook-f"></i></a>
+                <a class="btn btn-link btn-floating btn-lg text-white m-1" href="#!" role="button"><i class="fab fa-twitter"></i></a>
+                <a class="btn btn-link btn-floating btn-lg text-white m-1" href="#!" role="button"><i class="fab fa-google"></i></a>
+                <a class="btn btn-link btn-floating btn-lg text-white m-1" href="#!" role="button"><i class="fab fa-instagram"></i></a>
+                <a class="btn btn-link btn-floating btn-lg text-white m-1" href="#!" role="button"><i class="fab fa-linkedin"></i></a>
+                <a class="btn btn-link btn-floating btn-lg text-white m-1" href="#!" role="button"><i class="fab fa-github"></i></a>
+            </section>
+            </div>
+
+        <div class="text-center p-4" style="background-color: rgba(0, 0, 0, 0.05);">
+            Copyright 2025 © Jurassic Park Pvt. Ltd. All Rights Reserved.
+        </div>
+        </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous">
+    </script>
+</body>
+</html>
